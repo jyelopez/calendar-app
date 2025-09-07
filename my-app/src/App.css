@@ -1,0 +1,33 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.btns {
+  display: flex;
+  justify-content: center; /* centers items horizontally */
+  align-items: center;     /* centers items vertically (if height is set) */
+  gap: 10px;
+  height: 100px;     
+  padding: 20px;    
+}
+
+.button-up,
+.button-down {
+  /* These can stay flex if you want to center content inside */
+  display: flex;
+  align-items: center; /* vertical alignment inside the button */
+  justify-content: center; /* horizontal alignment inside the button */
+}
+.button-up button,
+.button-down button{
+  aspect-ratio: 1/1;
+  width: 30px;
+  font-size: 10px;
+}
+.header-button-container {
+  display: flex;
+  justify-content: space-between;
+}
